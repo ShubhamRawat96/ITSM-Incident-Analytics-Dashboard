@@ -72,9 +72,6 @@ ITSM-Incident-Analytics-Dashboard
 ├── SLA_Analysis.png
 ├── Ageing_Analysis.png
 
-## Dashboard Preview
-
-(Add your dashboard screenshots here)
 
 ## Author
 
